@@ -1,6 +1,0 @@
-<link rel="stylesheet" type="text/css" href="/asciinema-player.css" />
-<script src="/asciinema-player.min.js"></script>
-Welcome to the starfield-mod-manager wiki!
-<script>
-AsciinemaPlayer.create('test.cast', document.getElementById('demo'));
-</script>
